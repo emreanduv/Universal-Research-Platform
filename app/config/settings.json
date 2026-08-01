@@ -1,0 +1,11 @@
+{
+    "first_run": false,
+    "analysis_mode": "local",
+    "provider": "",
+    "model": "",
+    "temperature": 0.1,
+    "top_p": 0.9,
+    "max_tokens": 4000,
+    "meal": "diyanet_vakfi",
+    "language": "Turkce"
+}

@@ -1,0 +1,58 @@
+{
+  "1": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 8,
+    "book_name": "Rut",
+    "chapter": 1,
+    "name": "Rut 1",
+    "url": "https://api.getbible.net/v2/turkish/8/1.json",
+    "sha": "180de3093b461cdcefea0cf8855d6234669fb0d4"
+  },
+  "2": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 8,
+    "book_name": "Rut",
+    "chapter": 2,
+    "name": "Rut 2",
+    "url": "https://api.getbible.net/v2/turkish/8/2.json",
+    "sha": "6eee2f166a5d1e91f9352be496ce7406bd597daa"
+  },
+  "3": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 8,
+    "book_name": "Rut",
+    "chapter": 3,
+    "name": "Rut 3",
+    "url": "https://api.getbible.net/v2/turkish/8/3.json",
+    "sha": "3be55bbfd8a08c5646ff976b92e0494e2e3e1140"
+  },
+  "4": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 8,
+    "book_name": "Rut",
+    "chapter": 4,
+    "name": "Rut 4",
+    "url": "https://api.getbible.net/v2/turkish/8/4.json",
+    "sha": "44194444854681cbfe768d5424c9c47a9e60b02e"
+  }
+}

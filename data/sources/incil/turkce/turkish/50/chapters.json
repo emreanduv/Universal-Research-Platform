@@ -1,0 +1,58 @@
+{
+  "1": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 50,
+    "book_name": "Fililililer’e",
+    "chapter": 1,
+    "name": "Fililililer’e 1",
+    "url": "https://api.getbible.net/v2/turkish/50/1.json",
+    "sha": "0a7dcc3be2577bbe2e8e5061d5c734af52bcad41"
+  },
+  "2": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 50,
+    "book_name": "Fililililer’e",
+    "chapter": 2,
+    "name": "Fililililer’e 2",
+    "url": "https://api.getbible.net/v2/turkish/50/2.json",
+    "sha": "bff7fa5e9384f82189bf12295b94004fc9641a4a"
+  },
+  "3": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 50,
+    "book_name": "Fililililer’e",
+    "chapter": 3,
+    "name": "Fililililer’e 3",
+    "url": "https://api.getbible.net/v2/turkish/50/3.json",
+    "sha": "bab9fa05a48b10e3cf7de3ef87fd22778dda65a3"
+  },
+  "4": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 50,
+    "book_name": "Fililililer’e",
+    "chapter": 4,
+    "name": "Fililililer’e 4",
+    "url": "https://api.getbible.net/v2/turkish/50/4.json",
+    "sha": "87d8bddd594acc4d33f5f72f078bf12511ccb9dc"
+  }
+}

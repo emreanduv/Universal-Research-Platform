@@ -1,0 +1,72 @@
+{
+  "1": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 25,
+    "book_name": "Ağıtlar",
+    "chapter": 1,
+    "name": "Ağıtlar 1",
+    "url": "https://api.getbible.net/v2/turkish/25/1.json",
+    "sha": "e67f97315c5a8a7c564df02744478f43ad1c725b"
+  },
+  "2": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 25,
+    "book_name": "Ağıtlar",
+    "chapter": 2,
+    "name": "Ağıtlar 2",
+    "url": "https://api.getbible.net/v2/turkish/25/2.json",
+    "sha": "423206ef810eaf4cff8c2ca8223409e34f08af8b"
+  },
+  "3": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 25,
+    "book_name": "Ağıtlar",
+    "chapter": 3,
+    "name": "Ağıtlar 3",
+    "url": "https://api.getbible.net/v2/turkish/25/3.json",
+    "sha": "f6c6702ccaab81390faaeb7fba9beabe073cd20b"
+  },
+  "4": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 25,
+    "book_name": "Ağıtlar",
+    "chapter": 4,
+    "name": "Ağıtlar 4",
+    "url": "https://api.getbible.net/v2/turkish/25/4.json",
+    "sha": "00a97fa41337ccd57eb40bf471ec42ddad2a7125"
+  },
+  "5": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 25,
+    "book_name": "Ağıtlar",
+    "chapter": 5,
+    "name": "Ağıtlar 5",
+    "url": "https://api.getbible.net/v2/turkish/25/5.json",
+    "sha": "a1ccb9bc8e0c121b4cb5d7f429d48518a452aa2a"
+  }
+}

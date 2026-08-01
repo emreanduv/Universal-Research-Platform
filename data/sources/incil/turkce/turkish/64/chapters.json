@@ -1,0 +1,16 @@
+{
+  "1": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 64,
+    "book_name": "3 Yuhanna",
+    "chapter": 1,
+    "name": "3 Yuhanna 1",
+    "url": "https://api.getbible.net/v2/turkish/64/1.json",
+    "sha": "a1fdc853af127d2469b6d139d39c154b3ed89d86"
+  }
+}

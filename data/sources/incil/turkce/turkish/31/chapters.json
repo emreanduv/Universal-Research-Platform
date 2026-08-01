@@ -1,0 +1,16 @@
+{
+  "1": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 31,
+    "book_name": "Obadya",
+    "chapter": 1,
+    "name": "Obadya 1",
+    "url": "https://api.getbible.net/v2/turkish/31/1.json",
+    "sha": "9bd08a5c572e80ee4eab341b3188b758a1055a09"
+  }
+}

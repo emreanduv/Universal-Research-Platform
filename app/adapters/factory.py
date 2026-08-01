@@ -1,0 +1,15 @@
+from .quran_adapter import QuranAdapter
+
+class AdapterFactory:
+
+    _adapters = {
+        "kuran": QuranAdapter(),
+    }
+
+    @classmethod
+    def get_adapter(cls, source):
+
+        if source not in cls._adapters:
+            raise ValueError(f"Desteklenmeyen kaynak: {source}")
+
+        return cls._adapters[source]

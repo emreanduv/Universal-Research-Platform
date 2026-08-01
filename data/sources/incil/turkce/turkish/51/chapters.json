@@ -1,0 +1,58 @@
+{
+  "1": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 51,
+    "book_name": "Koloseliler’e",
+    "chapter": 1,
+    "name": "Koloseliler’e 1",
+    "url": "https://api.getbible.net/v2/turkish/51/1.json",
+    "sha": "e6aedfb8f410eedba10452e9c4d71e8dfc0938e7"
+  },
+  "2": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 51,
+    "book_name": "Koloseliler’e",
+    "chapter": 2,
+    "name": "Koloseliler’e 2",
+    "url": "https://api.getbible.net/v2/turkish/51/2.json",
+    "sha": "d52ce8db1cd0a8a455afa8155abc913e7031f536"
+  },
+  "3": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 51,
+    "book_name": "Koloseliler’e",
+    "chapter": 3,
+    "name": "Koloseliler’e 3",
+    "url": "https://api.getbible.net/v2/turkish/51/3.json",
+    "sha": "e83b1d876e9abcaf402f31c7eaff472541b13d10"
+  },
+  "4": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 51,
+    "book_name": "Koloseliler’e",
+    "chapter": 4,
+    "name": "Koloseliler’e 4",
+    "url": "https://api.getbible.net/v2/turkish/51/4.json",
+    "sha": "526169c96008a879ed6646c06ba6a83decf9e53a"
+  }
+}

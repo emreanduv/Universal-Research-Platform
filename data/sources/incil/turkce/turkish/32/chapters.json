@@ -1,0 +1,58 @@
+{
+  "1": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 32,
+    "book_name": "Yunus",
+    "chapter": 1,
+    "name": "Yunus 1",
+    "url": "https://api.getbible.net/v2/turkish/32/1.json",
+    "sha": "a524bab8584293712eb569c342c161ca6e7f2a19"
+  },
+  "2": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 32,
+    "book_name": "Yunus",
+    "chapter": 2,
+    "name": "Yunus 2",
+    "url": "https://api.getbible.net/v2/turkish/32/2.json",
+    "sha": "9a6bc6e0ae7ccfa036c5edb9b43c4bd5d1330714"
+  },
+  "3": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 32,
+    "book_name": "Yunus",
+    "chapter": 3,
+    "name": "Yunus 3",
+    "url": "https://api.getbible.net/v2/turkish/32/3.json",
+    "sha": "b72605ce1f88ddb0e6a67610bd072feec36eb976"
+  },
+  "4": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 32,
+    "book_name": "Yunus",
+    "chapter": 4,
+    "name": "Yunus 4",
+    "url": "https://api.getbible.net/v2/turkish/32/4.json",
+    "sha": "832c84ff6859d5b8a3dafbb0ac71abc038c32aad"
+  }
+}

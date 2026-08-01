@@ -1,0 +1,44 @@
+{
+  "1": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 56,
+    "book_name": "Titus’a",
+    "chapter": 1,
+    "name": "Titus’a 1",
+    "url": "https://api.getbible.net/v2/turkish/56/1.json",
+    "sha": "46ba736940e36d8ba6762106784c9b462ac848ee"
+  },
+  "2": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 56,
+    "book_name": "Titus’a",
+    "chapter": 2,
+    "name": "Titus’a 2",
+    "url": "https://api.getbible.net/v2/turkish/56/2.json",
+    "sha": "faf4e0d146ecd098b711a6de1c37cf8183b0021f"
+  },
+  "3": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 56,
+    "book_name": "Titus’a",
+    "chapter": 3,
+    "name": "Titus’a 3",
+    "url": "https://api.getbible.net/v2/turkish/56/3.json",
+    "sha": "7f4f4b9ad56a5421b05aa48c056a3933995c2de9"
+  }
+}

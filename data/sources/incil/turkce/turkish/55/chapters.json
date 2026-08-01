@@ -1,0 +1,58 @@
+{
+  "1": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 55,
+    "book_name": "2 Timoteos’a",
+    "chapter": 1,
+    "name": "2 Timoteos’a 1",
+    "url": "https://api.getbible.net/v2/turkish/55/1.json",
+    "sha": "30dbabd6c910ecf561c8e06aa6d1d2361f139b34"
+  },
+  "2": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 55,
+    "book_name": "2 Timoteos’a",
+    "chapter": 2,
+    "name": "2 Timoteos’a 2",
+    "url": "https://api.getbible.net/v2/turkish/55/2.json",
+    "sha": "7fb0a71ee7ae9e1e962bc1da60aeedb308fab888"
+  },
+  "3": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 55,
+    "book_name": "2 Timoteos’a",
+    "chapter": 3,
+    "name": "2 Timoteos’a 3",
+    "url": "https://api.getbible.net/v2/turkish/55/3.json",
+    "sha": "58a9907cb1c8f23eda490139f6c2299caf0c44be"
+  },
+  "4": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 55,
+    "book_name": "2 Timoteos’a",
+    "chapter": 4,
+    "name": "2 Timoteos’a 4",
+    "url": "https://api.getbible.net/v2/turkish/55/4.json",
+    "sha": "a3a7e953eab688cb74d89f1ffd1a443db31655a9"
+  }
+}

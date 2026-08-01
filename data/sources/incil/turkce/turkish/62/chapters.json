@@ -1,0 +1,72 @@
+{
+  "1": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 62,
+    "book_name": "1 Yuhanna",
+    "chapter": 1,
+    "name": "1 Yuhanna 1",
+    "url": "https://api.getbible.net/v2/turkish/62/1.json",
+    "sha": "a1cce8d53498b103cbb9e1dc3ea6385b8abef88d"
+  },
+  "2": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 62,
+    "book_name": "1 Yuhanna",
+    "chapter": 2,
+    "name": "1 Yuhanna 2",
+    "url": "https://api.getbible.net/v2/turkish/62/2.json",
+    "sha": "f667ee852a4fc70cde4f650a857fc492755d949f"
+  },
+  "3": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 62,
+    "book_name": "1 Yuhanna",
+    "chapter": 3,
+    "name": "1 Yuhanna 3",
+    "url": "https://api.getbible.net/v2/turkish/62/3.json",
+    "sha": "0ecc7b19a8bb4f5335d78275cb1060f44640f194"
+  },
+  "4": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 62,
+    "book_name": "1 Yuhanna",
+    "chapter": 4,
+    "name": "1 Yuhanna 4",
+    "url": "https://api.getbible.net/v2/turkish/62/4.json",
+    "sha": "629c533e3dcfb2db09db5e3b8d66d19384d8a6ac"
+  },
+  "5": {
+    "translation": "Turkish",
+    "abbreviation": "turkish",
+    "lang": "tr",
+    "language": "Turkish",
+    "direction": "LTR",
+    "encoding": "UTF-8",
+    "book_nr": 62,
+    "book_name": "1 Yuhanna",
+    "chapter": 5,
+    "name": "1 Yuhanna 5",
+    "url": "https://api.getbible.net/v2/turkish/62/5.json",
+    "sha": "8466986d0dbddff61a41a3c1e5cfdd689500c0a4"
+  }
+}
