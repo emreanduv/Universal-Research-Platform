@@ -108,13 +108,13 @@ Meal:
 
 """
 
-        if a.original:
+        if a.original_text:
 
             context += f"""
 
 Orijinal:
 
-{a.original}
+{a.original_text}
 
 """
 

@@ -1,1 +1,4 @@
+# Mevzuat Rehberi ek paket gerektirmez.
+# Kanun güncellemek için:   pdfplumber
+# Kur'an akışı (Ollama) için: requests
 requests

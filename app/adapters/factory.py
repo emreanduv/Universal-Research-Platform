@@ -1,9 +1,11 @@
 from .quran_adapter import QuranAdapter
+from .mevzuat_adapter import MevzuatAdapter
 
 class AdapterFactory:
 
     _adapters = {
         "kuran": QuranAdapter(),
+        "mevzuat": MevzuatAdapter(),
     }
 
     @classmethod
