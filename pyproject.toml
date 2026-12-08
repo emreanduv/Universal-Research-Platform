@@ -1,9 +1,12 @@
 [project]
-name = "kutsal-kitaplar"
-version = "1.0.0"
-description = "Universal Research Platform"
+name = "universal-research-platform"
+version = "1.2.0"
+description = "Universal Research Platform — Mevzuat Rehberi ve kaynak araştırma motoru"
 requires-python = ">=3.11"
 
-dependencies = [
-    "requests"
-]
+# Mevzuat Rehberi ek paket gerektirmez.
+dependencies = []
+
+[project.optional-dependencies]
+guncelleme = ["pdfplumber"]   # kanunu mevzuat.gov.tr PDF'inden yeniden ayrıştırmak için
+kuran = ["requests"]          # Kur'an akışındaki yerel yapay zekâ (Ollama) için

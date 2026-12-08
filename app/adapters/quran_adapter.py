@@ -28,7 +28,7 @@ class QuranAdapter(BaseAdapter):
 
                     text=verse["turkish"]["diyanet_vakfi"],
 
-                    original=verse["arabic"]
+                    original_text=verse["arabic"]
 
                 )
 
