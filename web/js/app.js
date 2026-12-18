@@ -300,7 +300,7 @@ function dilSor() {
     kutu.querySelectorAll("button").forEach((b) => b.addEventListener("click", () => {
       D.dil = b.dataset.d; saklama.yaz("dil", D.dil); kutu.hidden = true; ciz(); bitir();
     }));
-    kutu.querySelector(".secili").focus();
+    try { if (!window.frameElement && window === window.top) kutu.querySelector(".secili").focus(); } catch (e) { /* çerçeve içinde odak verilmez */ }
   });
 }
 
@@ -322,7 +322,8 @@ async function basla() {
 
 // Ekran uyanık kalsın (okurken kararmasın)
 let kilit = null;
-async function uyanik() { try { if ("wakeLock" in navigator && document.visibilityState === "visible") kilit = await navigator.wakeLock.request("screen"); } catch (e) { kilit = null; } }
+async function uyanik() { try { if ("wakeLock" in navigator && document.visibilityState === "visible"
+    && (!document.featurePolicy || document.featurePolicy.allowsFeature("screen-wake-lock"))) kilit = await navigator.wakeLock.request("screen"); } catch (e) { kilit = null; } }
 document.addEventListener("visibilitychange", uyanik);
 uyanik();
 
