@@ -17,3 +17,12 @@ jobs:
           python-version: "3.12"
       - name: Mevzuat Rehberi testleri
         run: python3 tests/test_mevzuat.py -v
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Web arayüzü arama testleri (45 kanun)
+        run: node tests/web_arama.test.js
+      - name: Web verisi güncel mi
+        run: |
+          python3 araclar/web_veri.py
+          git diff --exit-code web/veri || (echo "web/veri eski: python3 araclar/web_veri.py çalıştır" && exit 1)

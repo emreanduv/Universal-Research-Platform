@@ -3,10 +3,11 @@
   "kisa": "TBK",
   "ad": "Türk Borçlar Kanunu",
   "no": "6098",
-  "tertip": "5"
+  "tertip": "5",
+  "konu": "borc"
  },
  "kaynak": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6098.pdf",
- "alinma": "30.10.2026",
+ "alinma": "19.12.2026",
  "maddeler": [
   {
    "no": 1,
