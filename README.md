@@ -10,11 +10,19 @@ Bir Mr. Anduv! yapımıdır.
 Platformun ilk tamamlanan modülü. Gündelik dille sorulan bir soruya ilgili kanun maddesini numarası, başlık yolu ve
 tam metniyle gösterir; konu henüz eklenmemiş bir kanundaysa ilgili kanunu ve başvurulacak makamı söyler.
 
-- **Kapsam:** Türk Borçlar Kanunu (6098) — 649 madde ve 2 geçici madde, değişiklik notlarıyla.
+- **Kapsam:** 45 kanun, 9.282 madde: Anayasa, Türk Medeni, Borçlar, Ceza, Ticaret, İş, Tüketici, İcra ve İflas,
+  Kat Mülkiyeti, Karayolları Trafik, KVKK, vergi kanunları ve daha fazlası (liste: `app/mevzuat/kanunlar.py`).
+  Uçbirim sürümü şimdilik Türk Borçlar Kanunu ile çalışır; web arayüzü hepsini kapsar.
 - **Tamamen çevrimdışı ve ücretsiz:** API, anahtar, internet ya da ek paket gerekmez.
 - **Kaynak:** Metin mevzuat.gov.tr'den alınır; her cevapta metnin alındığı tarih yazar. Kanun metinleri
   FSEK md. 31 gereği serbestçe kullanılabilir.
 - Bilgilendirme amaçlıdır, hukuki danışmanlık değildir.
+
+### Web arayüzü (`web/`)
+
+Yaşam Rehberi görünüşünde, telefona uygun, internetsiz çalışan arayüz: soru sor, kanunlara göz at, maddeleri kaydet.
+Her açılışta dil sorulur (Türkçe / English). Veri `python3 araclar/web_veri.py` ile `web/veri/` altına paketlenir;
+arama testleri `node tests/web_arama.test.js`. Yerelde denemek için: `cd web && python3 -m http.server`.
 
 ### Kullanım
 
